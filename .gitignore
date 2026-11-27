@@ -1,0 +1,13 @@
+# Outputs are written by the notebook; they are not stored in the repository
+figures/
+tables/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Word files and macOS
+*.docx
+~$*
+.DS_Store
