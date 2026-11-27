@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or its outputs, please cite the archived version and the paper."
+title: "Diamond-forming carbon shares the isotopic composition of mantle melts: analysis code and data"
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: Shea
+    given-names: Joshua
+    affiliation: "Department of Earth Sciences, University of Cambridge"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Mikhail
+    given-names: Sami
+    affiliation: "School of Earth and Environmental Sciences, University of St Andrews"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Shorttle
+    given-names: Oliver
+    affiliation: "Department of Earth Sciences and Institute of Astronomy, University of Cambridge"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords: [diamond, carbon isotopes, mantle, isotope fractionation, geochemistry]
