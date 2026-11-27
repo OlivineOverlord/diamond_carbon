@@ -1,0 +1,13 @@
+{
+  "title": "Diamond-forming carbon shares the isotopic composition of mantle melts: analysis code and data",
+  "upload_type": "software",
+  "description": "Jupyter notebook and input data reproducing every number, table and figure in Shea, Mikhail and Shorttle, 'Diamond-forming carbon shares the isotopic composition of mantle melts' (Geochemical Perspectives Letters, in review), and its Supplementary Information.",
+  "creators": [
+    {"name": "Shea, Joshua", "affiliation": "Department of Earth Sciences, University of Cambridge"},
+    {"name": "Mikhail, Sami", "affiliation": "School of Earth and Environmental Sciences, University of St Andrews"},
+    {"name": "Shorttle, Oliver", "affiliation": "Department of Earth Sciences and Institute of Astronomy, University of Cambridge"}
+  ],
+  "license": "MIT",
+  "keywords": ["diamond", "carbon isotopes", "mantle", "isotope fractionation", "geochemistry"],
+  "access_right": "open"
+}
